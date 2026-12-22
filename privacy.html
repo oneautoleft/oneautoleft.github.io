@@ -33,8 +33,9 @@ public. It is designed for the owner's account only and refuses to work with any
   led to a video, likes, comments, shares and subscribers gained or lost.</li>
   <li><code>youtube.upload</code> — upload and schedule videos on the owner's channel.</li>
 </ul>
-<p>The reporting part of the tool stores and uses only the read-only permissions, so it cannot upload anything. The
-upload permission is stored separately and is used only by the upload step.</p>
+<p>The scheduled reporting tasks store and use only the read-only permissions, so they cannot upload anything. The
+upload permission is stored separately. It is used only when the owner runs the upload tool itself: for approved
+uploads, and for that tool's own status report and on-demand comment reading.</p>
 
 <h2>Video uploads</h2>
 <p>The tool can upload and schedule videos without the owner sitting at the computer, but only under these rules:</p>
