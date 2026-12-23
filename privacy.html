@@ -35,7 +35,8 @@ public. It is designed for the owner's account only and refuses to work with any
 </ul>
 <p>The scheduled reporting tasks store and use only the read-only permissions, so they cannot upload anything. The
 upload permission is stored separately. It is used only when the owner runs the upload tool itself: for approved
-uploads, and for that tool's own status report and on-demand comment reading.</p>
+uploads, for that tool's own status report and on-demand comment reading, and for a local check, run by the
+owner, that the permission still works. That check reads only the channel ID and changes nothing.</p>
 
 <h2>Video uploads</h2>
 <p>The tool can upload and schedule videos without the owner sitting at the computer, but only under these rules:</p>
@@ -112,6 +113,9 @@ including the Limited Use requirements.</p>
   without the underlying data). Comments are read on demand and are not stored by the tool.</li>
   <li>If access is revoked or lapses, data received from YouTube is deleted from the owner's computer within 30 days.
   Deleting local data never deletes videos from YouTube.</li>
+  <li>These rules are applied by a cleanup that runs automatically every day while the owner's computer is on. If the
+  computer was off, the cleanup runs as soon as it is back on. Before treating access as lapsed, it first checks with
+  Google whether access still works.</li>
   <li>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">Google Account → Third-party
   connections</a> or through the <a href="https://security.google.com/settings/security/permissions">Google security
   settings page</a>. Revoking access stops all reading and uploading.</li>
