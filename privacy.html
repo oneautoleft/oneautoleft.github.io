@@ -14,7 +14,7 @@
 
 <main><div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="meta">OneAutoLeft Yerel · Effective December 22, 2026</p>
+<p class="meta">OneAutoLeft Yerel · Effective December 24, 2026</p>
 
 <p>This policy explains how <strong>OneAutoLeft Yerel</strong> (“the tool”) handles data it receives from Google.
 The tool is a private desktop program used by the owner of the
@@ -34,17 +34,22 @@ public. It is designed for the owner's account only and refuses to work with any
   <li><code>youtube.upload</code> — upload and schedule videos on the owner's channel.</li>
 </ul>
 <p>The scheduled reporting tasks store and use only the read-only permissions, so they cannot upload anything. The
-upload permission is stored separately. It is used only when the owner runs the upload tool itself: for approved
-uploads, for that tool's own status report and on-demand comment reading, and for a local check, run by the
-owner, that the permission still works. That check reads only the channel ID and changes nothing.</p>
+upload permission is stored separately. It is used only by the upload tool, which the owner runs directly or
+through an hourly scheduled task: for uploads that meet the rules below, for that tool's own status report and on-demand
+comment reading, and for a check that the permission still works and belongs to the right channel.</p>
 
 <h2>Video uploads</h2>
 <p>The tool can upload and schedule videos without the owner sitting at the computer, but only under these rules:</p>
 <ul>
-  <li>each video must first be explicitly approved by the owner; an approval covers that exact file and nothing else;</li>
-  <li>before upload, an AI assistant independently checks that the title and description only describe what is
-  actually visible in the video;</li>
-  <li>videos are uploaded as private and scheduled for the time the owner chose;</li>
+  <li>the owner has given a standing authorization for automatic publishing (since December 24, 2026), or has approved
+  the specific video; under the standing authorization the owner does not review each video before it is published;</li>
+  <li>under the standing authorization, one AI assistant (Claude) must first record that the video passed its accuracy,
+  privacy, copyright and quality checks; the record covers that exact file, title and description and nothing else;</li>
+  <li>immediately before every upload, a second AI assistant (Codex) independently checks the title and description
+  against still frames of the video, and checks for visible personal information and the stated music rights; if it does
+  not pass the video, nothing is uploaded;</li>
+  <li>videos are uploaded as private and scheduled for a time chosen by the owner or by the AI assistants, within limits
+  set in the tool (at most two videos a day, at least three hours apart); they become public at that time;</li>
   <li>the owner can stop automatic uploads at any time; this deletes the stored upload permission from the computer.
   Videos that are already scheduled stay scheduled on YouTube until the owner changes them in YouTube Studio. To revoke
   the Google permission itself, use the Google Account permissions page (see “Retention and deletion”).</li>
@@ -77,7 +82,9 @@ following data is sent to these providers for processing:</p>
 never used to develop, train or improve generalized AI or machine learning models. Sign-in tokens, passwords and API
 credentials are never given to the AI assistants. The providers process data under their own terms
 (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>).
-AI suggestions are proposals only; changes to the channel's strategy are made only by the owner.</p>
+Since December 24, 2026 the owner has also delegated routine channel decisions to these assistants: which videos to make and
+publish, their titles, descriptions, music and publishing times. The owner remains responsible for the channel and can
+withdraw this at any time.</p>
 
 <h2>Storage and security</h2>
 <ul>
